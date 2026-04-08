@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LampuPintar</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav>
+
+<h2>LampuPintar</h2>
+
+<div>
+<a href="#produk">Produk</a>
+<a href="#fitur">Fitur</a>
+<a href="#cara">Cara Kerja</a>
+<a href="#simulasi">Simulasi</a>
+<a href="#tutorial">Tutorial</a>
+<a href="#tentang">Tentang</a>
+<a href="#kontak">Kontak</a>
+</div>
+
+</nav>
+
+
+<div class="hero">
+
+<h1>LampuPintar</h1>
+<p>Lampu otomatis berbasis sensor cahaya (LDR)</p>
+
+<button onclick="scrollToProduk()">Lihat Produk</button>
+
+</div>
+
+
+<section id="produk">
+
+<h2 class="title fade">Penjelasan Produk</h2>
+
+<div class="card fade">
+
+<p>
+Lampu otomatis dengan sensor cahaya (LDR) adalah perangkat
+yang menyala saat gelap dan mati saat terang secara otomatis.
+</p>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="title fade">Keunggulan Produk</h2>
+
+<div class="stats fade">
+
+<div class="stat">⚡ Hemat Energi</div>
+<div class="stat">🔆 Sensor Cahaya</div>
+<div class="stat">🛠 Instalasi Mudah</div>
+<div class="stat">♻ Otomatis</div>
+
+</div>
+
+</section>
+
+
+<section id="fitur">
+
+<h2 class="title fade">Fitur Produk</h2>
+
+<div class="grid">
+
+<div class="card fade">
+<h3>Sensor LDR</h3>
+<p>Mendeteksi cahaya sekitar.</p>
+</div>
+
+<div class="card fade">
+<h3>Otomatis</h3>
+<p>Lampu menyala saat gelap.</p>
+</div>
+
+<div class="card fade">
+<h3>Efisien</h3>
+<p>Menghemat listrik.</p>
+</div>
+
+<div class="card fade">
+<h3>Tahan Lama</h3>
+<p>Komponen berkualitas.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="cara">
+
+<h2 class="title fade">Cara Kerja</h2>
+
+<div class="timeline fade">
+
+<div class="step">Sensor LDR mendeteksi cahaya</div>
+<div class="step">Sistem membaca intensitas</div>
+<div class="step">Lampu menyala saat gelap</div>
+<div class="step">Lampu mati saat terang</div>
+
+</div>
+
+</section>
+
+<section id="keamanan">
+
+<h2 class="title fade">Instruksi Keselamatan</h2>
+
+<div class="card fade">
+
+<ul>
+
+<li>Pastikan tegangan listrik sesuai spesifikasi</li>
+<li>Jangan menyentuh instalasi dengan tangan basah</li>
+<li>Matikan sumber listrik sebelum pemasangan</li>
+<li>Hindari pemasangan di tempat terkena air langsung</li>
+<li>Gunakan kabel dan komponen berkualitas</li>
+<li>Jauhkan dari jangkauan anak-anak</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title fade">Alat & Bahan</h2>
+
+<div class="grid">
+
+<div class="card fade">Obeng</div>
+<div class="card fade">Kabel listrik</div>
+<div class="card fade">Lampu</div>
+<div class="card fade">Sensor LDR</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title fade">Perawatan</h2>
+
+<div class="card fade">
+
+<ul>
+
+<li>Bersihkan sensor LDR secara berkala</li>
+<li>Periksa kabel setiap beberapa bulan</li>
+<li>Pastikan sensor tidak tertutup benda</li>
+<li>Gunakan lampu sesuai daya</li>
+<li>Simpan di tempat kering jika tidak digunakan</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<section id="simulasi">
+
+<h2 class="title fade">Simulasi Lampu</h2>
+
+<div class="lamp" id="lamp"></div>
+
+<div class="sim">
+
+<button onclick="siang()">Simulasi Siang</button>
+<button onclick="malam()">Simulasi Malam</button>
+
+</div>
+
+</section>
+
+<section id="tutorial">
+
+<h2 class="title fade">Video Tutorial Pemasangan</h2>
+
+<div class="card fade">
+
+<p>
+Tonton video berikut untuk melihat cara pemasangan lampu otomatis
+dengan sensor cahaya (LDR).
+</p>
+
+<br>
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
+
+<iframe 
+src="https://www.youtube.com/embed/ID_VIDEO_KAMU"
+title="Tutorial Lampu Otomatis"
+frameborder="0"
+allowfullscreen
+style="position:absolute;top:0;left:0;width:100%;height:100%;">
+
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="tentang">
+
+<h2 class="title fade">Tentang Pembuat</h2>
+
+<div class="card fade">
+
+<p>Produk ini dibuat oleh siswa dan siswi SMK jurusan TOI.</p>
+
+</div>
+
+</section>
+
+<section id="kontak">
+
+<h2 class="title fade">Kontak</h2>
+
+<div class="grid">
+
+<div class="card fade">
+
+<h3>Email</h3>
+
+<p>
+Jika ada pertanyaan mengenai produk, hubungi melalui email:
+</p>
+
+<a href="mailto:fhinokio03@gmail.com">
+    fhinokio03@gmail.com
+</a>
+
+</div>
+
+
+<div class="card fade">
+
+<h3>WhatsApp</h3>
+
+<p>
+Hubungi melalui WhatsApp:
+</p>
+
+<a href="https://wa.me/628988185530">
+Chat WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 LampuPintar
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
